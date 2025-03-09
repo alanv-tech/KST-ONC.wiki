@@ -17,10 +17,10 @@ Before proceeding, ensure you have the following:
 
 1. **Go to the main page:** Visit [this link](https://github.com/alanv-tech/KST-ONC) to access the repository.
 
-2. **Scroll to “Downloader”:** Find the “Downloader” button on the right side of the page and click on it.  
+2. **Download the source:** Find the “Downloader” button on the right side of the page and click on it.  
    ![](https://github.com/alanv-tech/KST-ONC/blob/main/images/clickonreleases.jpg)
 
-3. **Click on “index.html”:** Select the "index.html" file to proceed.  
+3. **Download the ONC:** Select the "onc-src.zip" file to proceed.  
    ![](https://github.com/alanv-tech/KST-ONC/blob/main/images/downloaddownloader.jpg)
 
 4. **Open the file manager:** Click on the circle button at the bottom right of your screen. Type “Files” and hit enter.
@@ -34,7 +34,7 @@ Before proceeding, ensure you have the following:
 7. **Copy network properties:** Copy all the text that appears (it should start with “{“ and end with “}”).  
    ![](https://github.com/alanv-tech/KST-ONC/blob/main/images/networkstatecopy.jpg)
 
-8. **Return to the file manager:** Go back to the file manager and click on “index.html”. This will open a webpage that looks like this:  
+8. **Return to the file manager:** Go back to the file manager. Click on "onc-src.zip" and click on "index.html". This will open a webpage that looks like this:  
    ![](https://github.com/alanv-tech/KST-ONC/blob/main/images/indexpage.jpg)
 
 9. **Paste network properties:** Paste your copied network properties into the “Type Network Properties” box and click **“Download ONC”**. Then, go back to the file manager and open the **network.zip** file.  
