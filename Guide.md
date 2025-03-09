@@ -65,7 +65,7 @@ Congratulations, you just absolutely annihilated Securly. Have fun!😀👍
 
 
 
-Troubleshooting
+## Troubleshooting
 If your computer crashes, you have to restart and try again from step 1.
 If the method stops working, check for updates.
 Ensure you follow each step correctly to avoid errors.
