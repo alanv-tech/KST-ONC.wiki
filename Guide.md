@@ -21,7 +21,7 @@ Before proceeding, ensure you have the following:
    ![](https://github.com/alanv-tech/KST-ONC/blob/main/images/clickonreleases.jpg)
 
 3. **Download the ONC:** Select the "onc-src.zip" file to proceed.  
-   ![](https://github.com/alanv-tech/KST-ONC/blob/main/images/downloaddownloader.jpg)
+   ![](https://github.com/alanv-tech/KST-ONC/blob/main/images/downloadsrc.jpg)
 
 4. **Open the file manager:** Click on the circle button at the bottom right of your screen. Type “Files” and hit enter.
 
