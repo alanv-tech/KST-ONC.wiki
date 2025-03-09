@@ -1,14 +1,14 @@
-Termination Instructions
+## Termination Instructions
 Use this to absolutely destroy the game blocker.
 Please do not abuse this or bad things will happen.
 
-PREREQUISITES
+## PREREQUISITES
 Stable internet connection
 Securly extension
 Correct DNS version
 ONC browser support (Version 1.4.0 or below)
 
-INSTRUCTIONS
+## INSTRUCTIONS
 Go to the main page at https://github.com/alanv-tech/KST-ONC
 
 
