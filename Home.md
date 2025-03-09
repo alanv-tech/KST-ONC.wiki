@@ -1,1 +1,70 @@
-Welcome to the KST-ONC wiki!
+Termination Instructions
+Use this to absolutely destroy the game blocker.
+Please do not abuse this or bad things will happen.
+
+PREREQUISITES
+Stable internet connection
+Securly extension
+Correct DNS version
+ONC browser support (Version 1.4.0 or below)
+
+INSTRUCTIONS
+Go to the main page at https://github.com/alanv-tech/KST-ONC
+
+
+Scroll down and look for “Downloader”. It should be on the right side. Click on it.
+
+
+
+
+Click on “index.html”
+ 
+
+
+Then, open the file manager by clicking on the circle button at the bottom right corner of your screen. Type in “Files” and hit enter.
+
+
+In a new tab in Chrome, enter “chrome://network” in the URL bar and click on “Network State”.
+
+
+
+ Now click on the plus sign to the left of the network you want to disable Securly on.
+
+
+ Copy all the text that appears. It should start with “{“ and end with “}”	
+
+
+Go back to the file manager. Click on “index.html”. It should bring up a webpage that looks like this:
+
+
+
+ Now paste your network properties into the “Type Network Properties” box and click on “Download ONC”
+Then, go back to the file manager and open the network.zip file.
+
+
+
+Open it and drag the “kill.onc” file (your killswitch) into the downloads folder.
+
+
+
+Go back to the “chrome://network” tab and go to “General”.
+
+
+
+11. Scroll all the way down until you see “Import ONC File” and click on “Choose File”
+After that, import your “kill.onc”
+
+
+12. Close and reopen Chrome (NOT YOUR CHROMEBOOK)
+
+
+Congratulations, you just absolutely annihilated Securly. Have fun!😀👍
+
+
+
+
+Troubleshooting
+If your computer crashes, you have to restart and try again from step 1.
+If the method stops working, check for updates.
+Ensure you follow each step correctly to avoid errors.
+To bring Securly back, restart your chromebook.
